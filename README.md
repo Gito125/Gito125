@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./terminal-banner.svg" alt="Ogwang Gift Gideon, systems engineer. I work out how things tick, connecting the dots until everything lights up." width="100%" />
+<img src="./terminal-banner.svg" alt="Ogwang Gift Gideon, systems engineer. I work out how things tick, connecting the dots until everything lights up. Motto: Every system has a pattern. I find it." width="100%" />
 
 <br><br>
 
@@ -33,6 +33,8 @@
 <summary>Read this page as plain text</summary>
 
 **Ogwang Gift Gideon**, systems engineer in Kampala, Uganda. I work out how things tick, connecting the dots until everything lights up.
+
+**Motto:** Every system has a pattern. I find it.
 
 - **[Acadex](https://acadex-ed.vercel.app/)** (live): school management for records, grades, attendance and fees. Running in a live school.
 - **[UTTER](https://github.com/Gito125/UTTER)** (working on Linux): local voice-to-text for developers, about 9x faster than real time on a laptop with no GPU.

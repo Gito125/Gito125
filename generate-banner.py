@@ -24,11 +24,12 @@ ASSETS = ROOT / "assets"
 NAME = "Ogwang Gift Gideon"
 TITLE = "Systems engineer"
 HEADLINE = ["I work out how things tick, connecting", "the dots until everything lights up."]
-HOST = "Andromeda-43"
+MOTTO = "Every system has a pattern. I find it."
+HOST = "Andromeda-45"
 USER = "gideon"
 
 BOOT_LOG = [  # (tag, message)
-    ("OK", "Booting Andromeda-43"),
+    ("OK", f"Booting {HOST}"),
     ("OK", "Mounted /systems/acadex (live in a school)"),
     ("OK", "Started utter.service (about 9x real time)"),
     ("..", "Loading motio.service (in development)"),
@@ -38,7 +39,7 @@ BOOT_LOG = [  # (tag, message)
 
 COMMANDS = [  # (command, output, typo) typo = (typed_wrong, characters_kept)
     ("whoami", "I ship from interface to database to deployment. Kampala, Uganda.", ("whoamme", 5)),
-    ("cat motto.txt", "Systems that outlast motivation.", None),
+    ("cat motto.txt", MOTTO, None),
     ("stack --list", "TypeScript, Python, Next.js, React, FastAPI, Prisma, PostgreSQL, Linux", None),
 ]
 
@@ -182,7 +183,7 @@ def galaxy(svg, cx, cy, radius):
 
 def banner():
     W, H = 1000, 640
-    svg = Svg(W, H, f"{NAME}, {TITLE.lower()}. {' '.join(HEADLINE)} Motto: systems that outlast motivation.")
+    svg = Svg(W, H, f"{NAME}, {TITLE.lower()}. {' '.join(HEADLINE)} Motto: {MOTTO}")
     # Resting state (no animation, or reduced motion) is the finished picture.
     svg.css.append(
         ".on{animation:on .1s linear both}"
